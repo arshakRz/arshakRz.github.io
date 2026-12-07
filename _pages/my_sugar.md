@@ -1,6 +1,6 @@
 ---
 layout: page
-title: A Special Question for My Sugar My Sugar 💞 👩‍🔬
+title: Will you be my girlfriend, my Sugar? 💞👩‍🔬
 permalink: /meow/
 nav: false
 ---
